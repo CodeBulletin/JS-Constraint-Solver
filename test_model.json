@@ -1,0 +1,16 @@
+{
+  "branches": [
+    "or#13-none @ line 2: if (test === 1 || test.error != 0 || someFn(a, b, c, obj)) { = TAKEN"
+  ],
+  "inputs": {
+    "test": 2,
+    "a": 0,
+    "b": 0,
+    "obj[c].flag": 0,
+    "c": 0,
+    "test.error": 0
+  },
+  "assumptions": {
+    "CALL(someFn(a, b, c, obj))": false
+  }
+}

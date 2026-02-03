@@ -1,0 +1,130 @@
+[
+  {
+    "path": 0,
+    "branches": [
+      "if#1 @ line 19: if (cfg.mode === \"off\") { = TAKEN"
+    ],
+    "inputs": {
+      "cfg.mode": "off"
+    },
+    "assumptions": {}
+  },
+  {
+    "path": 1,
+    "branches": [
+      "if#1 @ line 19: if (cfg.mode === \"off\") { = NOT TAKEN",
+      "or#2-part1 @ line 31: if (w > 50 || (guardFn && guardFn(x, y))) { = TAKEN",
+      "if#5 @ line 35: if (arr[x] >= 10 && cfg.state < cfg.limit) { = TAKEN"
+    ],
+    "inputs": {
+      "x": 51,
+      "y": 0,
+      "cfg.bias": 0,
+      "arr[x]": 10,
+      "cfg.limit": 0,
+      "cfg.mode": ""
+    },
+    "assumptions": {}
+  },
+  {
+    "path": 2,
+    "branches": [
+      "if#1 @ line 19: if (cfg.mode === \"off\") { = NOT TAKEN",
+      "or#2-part1 @ line 31: if (w > 50 || (guardFn && guardFn(x, y))) { = TAKEN",
+      "if#5 @ line 35: if (arr[x] >= 10 && cfg.state < cfg.limit) { = NOT TAKEN"
+    ],
+    "inputs": {
+      "x": 51,
+      "y": 0,
+      "cfg.bias": 0,
+      "arr[x]": 9,
+      "cfg.limit": 0,
+      "cfg.mode": ""
+    },
+    "assumptions": {}
+  },
+  {
+    "path": 3,
+    "branches": [
+      "if#1 @ line 19: if (cfg.mode === \"off\") { = NOT TAKEN",
+      "or#3-part2 @ line 31: if (w > 50 || (guardFn && guardFn(x, y))) { = TAKEN",
+      "if#6 @ line 35: if (arr[x] >= 10 && cfg.state < cfg.limit) { = TAKEN"
+    ],
+    "inputs": {
+      "x": 50,
+      "y": 0,
+      "cfg.bias": 0,
+      "arr[x]": 10,
+      "cfg.limit": 0,
+      "cfg.mode": ""
+    },
+    "assumptions": {
+      "TRUTHY(guardFn)": true,
+      "guardFn(x, y)": true
+    }
+  },
+  {
+    "path": 4,
+    "branches": [
+      "if#1 @ line 19: if (cfg.mode === \"off\") { = NOT TAKEN",
+      "or#3-part2 @ line 31: if (w > 50 || (guardFn && guardFn(x, y))) { = TAKEN",
+      "if#6 @ line 35: if (arr[x] >= 10 && cfg.state < cfg.limit) { = NOT TAKEN"
+    ],
+    "inputs": {
+      "x": 50,
+      "y": 0,
+      "cfg.bias": 0,
+      "arr[x]": 9,
+      "cfg.limit": 0,
+      "cfg.mode": ""
+    },
+    "assumptions": {
+      "TRUTHY(guardFn)": true,
+      "guardFn(x, y)": true
+    }
+  },
+  {
+    "path": 5,
+    "branches": [
+      "if#1 @ line 19: if (cfg.mode === \"off\") { = NOT TAKEN",
+      "or#4-none @ line 31: if (w > 50 || (guardFn && guardFn(x, y))) { = NOT TAKEN",
+      "if#7 @ line 46: if (w <= 25 && cfg.level !== 0) { = TAKEN"
+    ],
+    "inputs": {
+      "x": 0,
+      "y": 0,
+      "cfg.bias": 51,
+      "arr[x]": 0,
+      "cfg.limit": 0,
+      "cfg.decay": 26,
+      "cfg.level": 1,
+      "cfg.mode": ""
+    },
+    "assumptions": {
+      "TRUTHY(guardFn)": false,
+      "guardFn(x, y)": true
+    }
+  },
+  {
+    "path": 6,
+    "branches": [
+      "if#1 @ line 19: if (cfg.mode === \"off\") { = NOT TAKEN",
+      "or#4-none @ line 31: if (w > 50 || (guardFn && guardFn(x, y))) { = NOT TAKEN",
+      "if#7 @ line 46: if (w <= 25 && cfg.level !== 0) { = NOT TAKEN"
+    ],
+    "inputs": {
+      "x": 51,
+      "y": 0,
+      "cfg.bias": 0,
+      "arr[x]": 0,
+      "cfg.limit": 0,
+      "cfg.decay": 0,
+      "cfg.level": 0,
+      "cfg.mode": ""
+    },
+    "assumptions": {
+      "TRUTHY(guardFn)": false,
+      "guardFn(x, y)": true
+    }
+  }
+]

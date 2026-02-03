@@ -1,0 +1,20 @@
+[
+  {
+    "branches": [
+      "or#1-part1 @ line 18: if (x == 0 || x != 0) { = TAKEN"
+    ],
+    "inputs": {
+      "x": 0
+    },
+    "assumptions": {}
+  },
+  {
+    "branches": [
+      "or#2-part2 @ line 18: if (x == 0 || x != 0) { = TAKEN"
+    ],
+    "inputs": {
+      "x": 1
+    },
+    "assumptions": {}
+  }
+]

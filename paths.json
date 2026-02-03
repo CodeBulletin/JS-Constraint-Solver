@@ -1,0 +1,975 @@
+[
+  {
+    "branches": [
+      {
+        "type": "Branch",
+        "id": "if#1 @ line 19: if (cfg.mode === \"off\") {",
+        "cond": {
+          "type": "Eq",
+          "left": {
+            "type": "Var",
+            "name": "cfg.mode"
+          },
+          "right": {
+            "type": "Str",
+            "value": "off"
+          }
+        },
+        "taken": true
+      }
+    ],
+    "returns": {
+      "type": "Return",
+      "value": {
+        "type": "Num",
+        "value": 0
+      }
+    }
+  },
+  {
+    "branches": [
+      {
+        "type": "Branch",
+        "id": "if#1 @ line 19: if (cfg.mode === \"off\") {",
+        "cond": {
+          "type": "Eq",
+          "left": {
+            "type": "Var",
+            "name": "cfg.mode"
+          },
+          "right": {
+            "type": "Str",
+            "value": "off"
+          }
+        },
+        "taken": false
+      },
+      {
+        "type": "Branch",
+        "id": "or#2-part1 @ line 31: if (w > 50 || (guardFn && guardFn(x, y))) {",
+        "cond": {
+          "type": "Gt",
+          "left": {
+            "type": "Add",
+            "left": {
+              "type": "Add",
+              "left": {
+                "type": "Var",
+                "name": "x"
+              },
+              "right": {
+                "type": "Var",
+                "name": "y"
+              }
+            },
+            "right": {
+              "type": "Var",
+              "name": "cfg.bias"
+            }
+          },
+          "right": {
+            "type": "Num",
+            "value": 50
+          }
+        },
+        "taken": true
+      },
+      {
+        "type": "Branch",
+        "id": "if#5 @ line 35: if (arr[x] >= 10 && cfg.state < cfg.limit) {",
+        "cond": {
+          "type": "And",
+          "left": {
+            "type": "Ge",
+            "left": {
+              "type": "Var",
+              "name": "arr[x]"
+            },
+            "right": {
+              "type": "Num",
+              "value": 10
+            }
+          },
+          "right": {
+            "type": "Lt",
+            "left": {
+              "type": "Sub",
+              "left": {
+                "type": "Add",
+                "left": {
+                  "type": "Add",
+                  "left": {
+                    "type": "Var",
+                    "name": "x"
+                  },
+                  "right": {
+                    "type": "Var",
+                    "name": "y"
+                  }
+                },
+                "right": {
+                  "type": "Var",
+                  "name": "cfg.bias"
+                }
+              },
+              "right": {
+                "type": "Add",
+                "left": {
+                  "type": "Var",
+                  "name": "x"
+                },
+                "right": {
+                  "type": "Num",
+                  "value": 1
+                }
+              }
+            },
+            "right": {
+              "type": "Var",
+              "name": "cfg.limit"
+            }
+          }
+        },
+        "taken": true
+      }
+    ],
+    "returns": {
+      "type": "Return",
+      "value": {
+        "type": "Mul",
+        "left": {
+          "type": "Sub",
+          "left": {
+            "type": "Add",
+            "left": {
+              "type": "Add",
+              "left": {
+                "type": "Var",
+                "name": "x"
+              },
+              "right": {
+                "type": "Var",
+                "name": "y"
+              }
+            },
+            "right": {
+              "type": "Var",
+              "name": "cfg.bias"
+            }
+          },
+          "right": {
+            "type": "Add",
+            "left": {
+              "type": "Var",
+              "name": "x"
+            },
+            "right": {
+              "type": "Num",
+              "value": 1
+            }
+          }
+        },
+        "right": {
+          "type": "Num",
+          "value": 2
+        }
+      }
+    }
+  },
+  {
+    "branches": [
+      {
+        "type": "Branch",
+        "id": "if#1 @ line 19: if (cfg.mode === \"off\") {",
+        "cond": {
+          "type": "Eq",
+          "left": {
+            "type": "Var",
+            "name": "cfg.mode"
+          },
+          "right": {
+            "type": "Str",
+            "value": "off"
+          }
+        },
+        "taken": false
+      },
+      {
+        "type": "Branch",
+        "id": "or#2-part1 @ line 31: if (w > 50 || (guardFn && guardFn(x, y))) {",
+        "cond": {
+          "type": "Gt",
+          "left": {
+            "type": "Add",
+            "left": {
+              "type": "Add",
+              "left": {
+                "type": "Var",
+                "name": "x"
+              },
+              "right": {
+                "type": "Var",
+                "name": "y"
+              }
+            },
+            "right": {
+              "type": "Var",
+              "name": "cfg.bias"
+            }
+          },
+          "right": {
+            "type": "Num",
+            "value": 50
+          }
+        },
+        "taken": true
+      },
+      {
+        "type": "Branch",
+        "id": "if#5 @ line 35: if (arr[x] >= 10 && cfg.state < cfg.limit) {",
+        "cond": {
+          "type": "And",
+          "left": {
+            "type": "Ge",
+            "left": {
+              "type": "Var",
+              "name": "arr[x]"
+            },
+            "right": {
+              "type": "Num",
+              "value": 10
+            }
+          },
+          "right": {
+            "type": "Lt",
+            "left": {
+              "type": "Sub",
+              "left": {
+                "type": "Add",
+                "left": {
+                  "type": "Add",
+                  "left": {
+                    "type": "Var",
+                    "name": "x"
+                  },
+                  "right": {
+                    "type": "Var",
+                    "name": "y"
+                  }
+                },
+                "right": {
+                  "type": "Var",
+                  "name": "cfg.bias"
+                }
+              },
+              "right": {
+                "type": "Add",
+                "left": {
+                  "type": "Var",
+                  "name": "x"
+                },
+                "right": {
+                  "type": "Num",
+                  "value": 1
+                }
+              }
+            },
+            "right": {
+              "type": "Var",
+              "name": "cfg.limit"
+            }
+          }
+        },
+        "taken": false
+      }
+    ],
+    "returns": {
+      "type": "Return",
+      "value": {
+        "type": "Sub",
+        "left": {
+          "type": "Var",
+          "name": "arr[y]"
+        },
+        "right": {
+          "type": "Sub",
+          "left": {
+            "type": "Add",
+            "left": {
+              "type": "Add",
+              "left": {
+                "type": "Var",
+                "name": "x"
+              },
+              "right": {
+                "type": "Var",
+                "name": "y"
+              }
+            },
+            "right": {
+              "type": "Var",
+              "name": "cfg.bias"
+            }
+          },
+          "right": {
+            "type": "Add",
+            "left": {
+              "type": "Var",
+              "name": "x"
+            },
+            "right": {
+              "type": "Num",
+              "value": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "branches": [
+      {
+        "type": "Branch",
+        "id": "if#1 @ line 19: if (cfg.mode === \"off\") {",
+        "cond": {
+          "type": "Eq",
+          "left": {
+            "type": "Var",
+            "name": "cfg.mode"
+          },
+          "right": {
+            "type": "Str",
+            "value": "off"
+          }
+        },
+        "taken": false
+      },
+      {
+        "type": "Branch",
+        "id": "or#3-part2 @ line 31: if (w > 50 || (guardFn && guardFn(x, y))) {",
+        "cond": {
+          "type": "And",
+          "left": {
+            "type": "Not",
+            "expr": {
+              "type": "Gt",
+              "left": {
+                "type": "Add",
+                "left": {
+                  "type": "Add",
+                  "left": {
+                    "type": "Var",
+                    "name": "x"
+                  },
+                  "right": {
+                    "type": "Var",
+                    "name": "y"
+                  }
+                },
+                "right": {
+                  "type": "Var",
+                  "name": "cfg.bias"
+                }
+              },
+              "right": {
+                "type": "Num",
+                "value": 50
+              }
+            }
+          },
+          "right": {
+            "type": "And",
+            "left": {
+              "type": "Var",
+              "name": "guardFn"
+            },
+            "right": {
+              "type": "Call",
+              "name": "guardFn(x, y)"
+            }
+          }
+        },
+        "taken": true
+      },
+      {
+        "type": "Branch",
+        "id": "if#6 @ line 35: if (arr[x] >= 10 && cfg.state < cfg.limit) {",
+        "cond": {
+          "type": "And",
+          "left": {
+            "type": "Ge",
+            "left": {
+              "type": "Var",
+              "name": "arr[x]"
+            },
+            "right": {
+              "type": "Num",
+              "value": 10
+            }
+          },
+          "right": {
+            "type": "Lt",
+            "left": {
+              "type": "Sub",
+              "left": {
+                "type": "Add",
+                "left": {
+                  "type": "Add",
+                  "left": {
+                    "type": "Var",
+                    "name": "x"
+                  },
+                  "right": {
+                    "type": "Var",
+                    "name": "y"
+                  }
+                },
+                "right": {
+                  "type": "Var",
+                  "name": "cfg.bias"
+                }
+              },
+              "right": {
+                "type": "Add",
+                "left": {
+                  "type": "Var",
+                  "name": "x"
+                },
+                "right": {
+                  "type": "Num",
+                  "value": 1
+                }
+              }
+            },
+            "right": {
+              "type": "Var",
+              "name": "cfg.limit"
+            }
+          }
+        },
+        "taken": true
+      }
+    ],
+    "returns": {
+      "type": "Return",
+      "value": {
+        "type": "Mul",
+        "left": {
+          "type": "Sub",
+          "left": {
+            "type": "Add",
+            "left": {
+              "type": "Add",
+              "left": {
+                "type": "Var",
+                "name": "x"
+              },
+              "right": {
+                "type": "Var",
+                "name": "y"
+              }
+            },
+            "right": {
+              "type": "Var",
+              "name": "cfg.bias"
+            }
+          },
+          "right": {
+            "type": "Add",
+            "left": {
+              "type": "Var",
+              "name": "x"
+            },
+            "right": {
+              "type": "Num",
+              "value": 1
+            }
+          }
+        },
+        "right": {
+          "type": "Num",
+          "value": 2
+        }
+      }
+    }
+  },
+  {
+    "branches": [
+      {
+        "type": "Branch",
+        "id": "if#1 @ line 19: if (cfg.mode === \"off\") {",
+        "cond": {
+          "type": "Eq",
+          "left": {
+            "type": "Var",
+            "name": "cfg.mode"
+          },
+          "right": {
+            "type": "Str",
+            "value": "off"
+          }
+        },
+        "taken": false
+      },
+      {
+        "type": "Branch",
+        "id": "or#3-part2 @ line 31: if (w > 50 || (guardFn && guardFn(x, y))) {",
+        "cond": {
+          "type": "And",
+          "left": {
+            "type": "Not",
+            "expr": {
+              "type": "Gt",
+              "left": {
+                "type": "Add",
+                "left": {
+                  "type": "Add",
+                  "left": {
+                    "type": "Var",
+                    "name": "x"
+                  },
+                  "right": {
+                    "type": "Var",
+                    "name": "y"
+                  }
+                },
+                "right": {
+                  "type": "Var",
+                  "name": "cfg.bias"
+                }
+              },
+              "right": {
+                "type": "Num",
+                "value": 50
+              }
+            }
+          },
+          "right": {
+            "type": "And",
+            "left": {
+              "type": "Var",
+              "name": "guardFn"
+            },
+            "right": {
+              "type": "Call",
+              "name": "guardFn(x, y)"
+            }
+          }
+        },
+        "taken": true
+      },
+      {
+        "type": "Branch",
+        "id": "if#6 @ line 35: if (arr[x] >= 10 && cfg.state < cfg.limit) {",
+        "cond": {
+          "type": "And",
+          "left": {
+            "type": "Ge",
+            "left": {
+              "type": "Var",
+              "name": "arr[x]"
+            },
+            "right": {
+              "type": "Num",
+              "value": 10
+            }
+          },
+          "right": {
+            "type": "Lt",
+            "left": {
+              "type": "Sub",
+              "left": {
+                "type": "Add",
+                "left": {
+                  "type": "Add",
+                  "left": {
+                    "type": "Var",
+                    "name": "x"
+                  },
+                  "right": {
+                    "type": "Var",
+                    "name": "y"
+                  }
+                },
+                "right": {
+                  "type": "Var",
+                  "name": "cfg.bias"
+                }
+              },
+              "right": {
+                "type": "Add",
+                "left": {
+                  "type": "Var",
+                  "name": "x"
+                },
+                "right": {
+                  "type": "Num",
+                  "value": 1
+                }
+              }
+            },
+            "right": {
+              "type": "Var",
+              "name": "cfg.limit"
+            }
+          }
+        },
+        "taken": false
+      }
+    ],
+    "returns": {
+      "type": "Return",
+      "value": {
+        "type": "Sub",
+        "left": {
+          "type": "Var",
+          "name": "arr[y]"
+        },
+        "right": {
+          "type": "Sub",
+          "left": {
+            "type": "Add",
+            "left": {
+              "type": "Add",
+              "left": {
+                "type": "Var",
+                "name": "x"
+              },
+              "right": {
+                "type": "Var",
+                "name": "y"
+              }
+            },
+            "right": {
+              "type": "Var",
+              "name": "cfg.bias"
+            }
+          },
+          "right": {
+            "type": "Add",
+            "left": {
+              "type": "Var",
+              "name": "x"
+            },
+            "right": {
+              "type": "Num",
+              "value": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "branches": [
+      {
+        "type": "Branch",
+        "id": "if#1 @ line 19: if (cfg.mode === \"off\") {",
+        "cond": {
+          "type": "Eq",
+          "left": {
+            "type": "Var",
+            "name": "cfg.mode"
+          },
+          "right": {
+            "type": "Str",
+            "value": "off"
+          }
+        },
+        "taken": false
+      },
+      {
+        "type": "Branch",
+        "id": "or#4-none @ line 31: if (w > 50 || (guardFn && guardFn(x, y))) {",
+        "cond": {
+          "type": "And",
+          "left": {
+            "type": "Not",
+            "expr": {
+              "type": "Gt",
+              "left": {
+                "type": "Add",
+                "left": {
+                  "type": "Add",
+                  "left": {
+                    "type": "Var",
+                    "name": "x"
+                  },
+                  "right": {
+                    "type": "Var",
+                    "name": "y"
+                  }
+                },
+                "right": {
+                  "type": "Var",
+                  "name": "cfg.bias"
+                }
+              },
+              "right": {
+                "type": "Num",
+                "value": 50
+              }
+            }
+          },
+          "right": {
+            "type": "Not",
+            "expr": {
+              "type": "And",
+              "left": {
+                "type": "Var",
+                "name": "guardFn"
+              },
+              "right": {
+                "type": "Call",
+                "name": "guardFn(x, y)"
+              }
+            }
+          }
+        },
+        "taken": false
+      },
+      {
+        "type": "Branch",
+        "id": "if#7 @ line 46: if (w <= 25 && cfg.level !== 0) {",
+        "cond": {
+          "type": "And",
+          "left": {
+            "type": "Le",
+            "left": {
+              "type": "Sub",
+              "left": {
+                "type": "Add",
+                "left": {
+                  "type": "Add",
+                  "left": {
+                    "type": "Var",
+                    "name": "x"
+                  },
+                  "right": {
+                    "type": "Var",
+                    "name": "y"
+                  }
+                },
+                "right": {
+                  "type": "Var",
+                  "name": "cfg.bias"
+                }
+              },
+              "right": {
+                "type": "Var",
+                "name": "cfg.decay"
+              }
+            },
+            "right": {
+              "type": "Num",
+              "value": 25
+            }
+          },
+          "right": {
+            "type": "Ne",
+            "left": {
+              "type": "Var",
+              "name": "cfg.level"
+            },
+            "right": {
+              "type": "Num",
+              "value": 0
+            }
+          }
+        },
+        "taken": true
+      }
+    ],
+    "returns": {
+      "type": "Return",
+      "value": {
+        "type": "Add",
+        "left": {
+          "type": "Sub",
+          "left": {
+            "type": "Add",
+            "left": {
+              "type": "Add",
+              "left": {
+                "type": "Var",
+                "name": "x"
+              },
+              "right": {
+                "type": "Var",
+                "name": "y"
+              }
+            },
+            "right": {
+              "type": "Var",
+              "name": "cfg.bias"
+            }
+          },
+          "right": {
+            "type": "Var",
+            "name": "cfg.decay"
+          }
+        },
+        "right": {
+          "type": "Var",
+          "name": "cfg.level"
+        }
+      }
+    }
+  },
+  {
+    "branches": [
+      {
+        "type": "Branch",
+        "id": "if#1 @ line 19: if (cfg.mode === \"off\") {",
+        "cond": {
+          "type": "Eq",
+          "left": {
+            "type": "Var",
+            "name": "cfg.mode"
+          },
+          "right": {
+            "type": "Str",
+            "value": "off"
+          }
+        },
+        "taken": false
+      },
+      {
+        "type": "Branch",
+        "id": "or#4-none @ line 31: if (w > 50 || (guardFn && guardFn(x, y))) {",
+        "cond": {
+          "type": "And",
+          "left": {
+            "type": "Not",
+            "expr": {
+              "type": "Gt",
+              "left": {
+                "type": "Add",
+                "left": {
+                  "type": "Add",
+                  "left": {
+                    "type": "Var",
+                    "name": "x"
+                  },
+                  "right": {
+                    "type": "Var",
+                    "name": "y"
+                  }
+                },
+                "right": {
+                  "type": "Var",
+                  "name": "cfg.bias"
+                }
+              },
+              "right": {
+                "type": "Num",
+                "value": 50
+              }
+            }
+          },
+          "right": {
+            "type": "Not",
+            "expr": {
+              "type": "And",
+              "left": {
+                "type": "Var",
+                "name": "guardFn"
+              },
+              "right": {
+                "type": "Call",
+                "name": "guardFn(x, y)"
+              }
+            }
+          }
+        },
+        "taken": false
+      },
+      {
+        "type": "Branch",
+        "id": "if#7 @ line 46: if (w <= 25 && cfg.level !== 0) {",
+        "cond": {
+          "type": "And",
+          "left": {
+            "type": "Le",
+            "left": {
+              "type": "Sub",
+              "left": {
+                "type": "Add",
+                "left": {
+                  "type": "Add",
+                  "left": {
+                    "type": "Var",
+                    "name": "x"
+                  },
+                  "right": {
+                    "type": "Var",
+                    "name": "y"
+                  }
+                },
+                "right": {
+                  "type": "Var",
+                  "name": "cfg.bias"
+                }
+              },
+              "right": {
+                "type": "Var",
+                "name": "cfg.decay"
+              }
+            },
+            "right": {
+              "type": "Num",
+              "value": 25
+            }
+          },
+          "right": {
+            "type": "Ne",
+            "left": {
+              "type": "Var",
+              "name": "cfg.level"
+            },
+            "right": {
+              "type": "Num",
+              "value": 0
+            }
+          }
+        },
+        "taken": false
+      }
+    ],
+    "returns": {
+      "type": "Return",
+      "value": {
+        "type": "Div",
+        "left": {
+          "type": "Sub",
+          "left": {
+            "type": "Add",
+            "left": {
+              "type": "Add",
+              "left": {
+                "type": "Var",
+                "name": "x"
+              },
+              "right": {
+                "type": "Var",
+                "name": "y"
+              }
+            },
+            "right": {
+              "type": "Var",
+              "name": "cfg.bias"
+            }
+          },
+          "right": {
+            "type": "Var",
+            "name": "cfg.decay"
+          }
+        },
+        "right": {
+          "type": "Num",
+          "value": 2
+        }
+      }
+    }
+  }
+]
